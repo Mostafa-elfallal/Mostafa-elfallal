@@ -30,6 +30,7 @@ mostafa login: _
 | [**aesdAssignments**](https://github.com/Mostafa-elfallal/aesdAssignments) | Advanced Embedded Linux Development: character driver, multithreaded socket daemon, Buildroot and Yocto images on QEMU |
 | [**AudioDev**](https://github.com/Mostafa-elfallal/AudioDev) | STM32F4 audio player with an LVGL UI, VS1053 codec over SPI and USB MSC + FatFs |
 | [**Graduation**](https://github.com/Mostafa-elfallal/Graduation) | CubeSat ADCS: STM32F4 sensor fusion and three-axis attitude control |
+| [**TestBlaze**](https://github.com/SpaceTestTeam/TestBlaze-Automated-UI-Testing-for-Demoblaze) | Team QA project for demoblaze.com, where I built the automation framework: Selenium WebDriver and TestNG page objects, RestAssured API tests and Allure reports |
 
 ## Toolbox
 
